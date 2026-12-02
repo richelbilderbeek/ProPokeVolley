@@ -7,7 +7,7 @@ Pokemon-themed volleyball game, written in Processing.
 ![ProPokeVolley v1.0](Screenshots/ProPokeVolley_1_0.png)
 
 You can play the game at 
-[the ProPokeVolley page of richelbilderbeek his GitHub pages](http://richelbilderbeek.github.io/ProPokeVolley/ProPokeVolley.html).
+[the ProPokeVolley page of richelbilderbeek his GitHub pages](https://richelbilderbeek.github.io/ProPokeVolley/).
 
 ## Controls
 
