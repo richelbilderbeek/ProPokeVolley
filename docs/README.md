@@ -12,7 +12,3 @@ Pokemon-themed volleyball game, written in Processing.
 * Arrow left: right player move left
 * Arrow right: right player move right
 * Arrow up: right player jumps
-
-## Source code
-
-The source code is at [GitHub](https://github.com/richelbilderbeek/ProPokeVolley).
