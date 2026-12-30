@@ -675,6 +675,13 @@ public class propokevolley_test
     assert_contains(".github/workflows/create_zensical_website.yaml", "run: ./scripts/add_game_to_website.sh");
   }
 
+  /// Tests R6.5: Every change to the game is uploaded to itch.io automatically
+  @Test
+  public void game_is_uploaded_to_itch() throws IOException
+  {
+    assert_contains(".github/workflows/release_itch.yaml", "- propokevolley.pde", "butler push");
+  }
+
   /// Tests R6.6: The game can be downloaded as a Debian package
   @Test
   public void game_is_a_debian_package() throws IOException
