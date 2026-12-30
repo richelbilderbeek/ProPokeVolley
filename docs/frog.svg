@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="-5 0 160 160">
+<!-- The left frog, as drawn by the game -->
+<g fill="none" stroke="rgb(60,150,50)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 122L18 150L46 151M104 122L131 150L103 151M38 90L16 116M111 90L133 116"/>
+</g>
+<ellipse cx="74" cy="88" rx="48" ry="52" fill="rgb(95,190,75)"/>
+<ellipse cx="74" cy="88" rx="30" ry="33" fill="rgb(225,240,170)"/>
+<path d="M33 108h83v12a14 14 0 0 1 -14 14h-55a14 14 0 0 1 -14 -14z" fill="rgb(220,40,40)"/>
+<g fill="rgb(95,190,75)"><ellipse cx="74" cy="48" rx="52" ry="28"/><circle cx="46" cy="22" r="18"/><circle cx="102" cy="22" r="18"/></g>
+<g fill="#fff"><circle cx="46" cy="21" r="12"/><circle cx="102" cy="21" r="12"/></g>
+<circle cx="50" cy="21" r="5"/><circle cx="106" cy="21" r="5"/>
+<path d="M45 49A30 14 0 0 0 103 49" fill="none" stroke="rgb(30,90,30)" stroke-width="4" stroke-linecap="round"/>
+</svg>

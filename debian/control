@@ -1,0 +1,17 @@
+Source: propokevolley
+Section: games
+Priority: optional
+Maintainer: Richèl Bilderbeek <richel@richelbilderbeek.nl>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://richelbilderbeek.github.io/ProPokeVolley/
+Vcs-Git: https://github.com/richelbilderbeek/ProPokeVolley.git
+Vcs-Browser: https://github.com/richelbilderbeek/ProPokeVolley
+Rules-Requires-Root: no
+
+Package: propokevolley
+Architecture: all
+Depends: ${misc:Depends}, default-jre (>= 2:1.17), fonts-dejavu-core
+Description: volleyball game for two players
+ Two frogs play volleyball below two hungry clouds. Feed the ball to the
+ cloud at the side of the other player to get a point.

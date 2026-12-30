@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+# './build.sh' has built the game already
+override_dh_auto_clean override_dh_auto_configure override_dh_auto_build override_dh_auto_test:
+
+override_dh_auto_install:
+	install -D debian/propokevolley.sh debian/propokevolley/usr/games/propokevolley
+	install -D -m 644 build/propokevolley.jar debian/propokevolley/usr/share/propokevolley/propokevolley.jar
+	install -D -m 644 build/core.jar debian/propokevolley/usr/share/propokevolley/core.jar
+	install -D -m 644 debian/propokevolley.desktop debian/propokevolley/usr/share/applications/propokevolley.desktop
+	install -D -m 644 docs/frog.svg debian/propokevolley/usr/share/icons/hicolor/scalable/apps/propokevolley.svg

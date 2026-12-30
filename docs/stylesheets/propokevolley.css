@@ -1,0 +1,56 @@
+/* The theme of the website matches the theme of the game:
+   the sea, the sand and the frogs with their red and blue swimming trunks */
+
+:root {
+  --md-primary-fg-color: rgb(30 130 190);
+  --md-primary-fg-color--light: rgb(135 206 235);
+  --md-primary-fg-color--dark: rgb(20 90 135);
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: rgb(220 40 40);
+}
+
+.md-footer,
+.md-footer-meta {
+  background: rgb(20 90 135);
+}
+
+/* The title is the beach: the sky, the sea and the sand, with a frog */
+.md-typeset h1 {
+  background:
+    url("../frog.svg") right 1rem bottom 0.1rem / 3.4rem 3.4rem no-repeat,
+    linear-gradient(rgb(135 206 235) 0 60%, rgb(30 130 190) 60% 75%, rgb(240 215 155) 75%);
+  border-radius: 0.2rem;
+  color: #000;
+  font-weight: bold;
+  min-height: 3.8rem;
+  padding: 0.5rem 5rem 0 1rem;
+}
+
+.md-typeset h2 {
+  border-bottom: 0.2rem solid rgb(240 215 155);
+}
+
+.md-content__inner.md-typeset a:not(.headerlink):not(.md-content__button) {
+  color: rgb(20 90 135);
+  text-decoration: underline;
+}
+
+.md-nav__item .md-nav__link--active {
+  color: rgb(20 90 135);
+  font-weight: 700;
+}
+
+/* The bullets are the colors of the swimming trunks */
+.md-typeset ul:not([class]) > li:nth-child(odd)::marker {
+  color: rgb(220 40 40);
+}
+
+.md-typeset ul:not([class]) > li:nth-child(even)::marker {
+  color: rgb(40 70 220);
+}
+
+.md-typeset table:not([class]) th {
+  background-color: rgb(20 90 135);
+  color: #fff;
+}

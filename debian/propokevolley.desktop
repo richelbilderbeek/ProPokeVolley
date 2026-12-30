@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ProPokeVolley
+GenericName=Volleyball game
+Comment=Volleyball for two frogs and two hungry clouds
+Exec=/usr/games/propokevolley
+Icon=propokevolley
+Terminal=false
+Categories=Game;ArcadeGame;
+Keywords=volleyball;ball;frog;cloud;beach;
