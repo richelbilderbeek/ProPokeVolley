@@ -6,6 +6,7 @@ It is one of [Richèl Bilderbeek's games](https://richelbilderbeek.github.io/gam
 ![ProPokeVolley, version 2.0](screenshots/propokevolley_2_0.png)
 
 - [Play it in your browser](play.md)
+  or at [itch.io](https://richelbilderbeek.itch.io/propokevolley)
 - [Download the Windows version](https://richelbilderbeek.github.io/ProPokeVolley/propokevolley_windows.zip): unzip it and run `propokevolley.exe`
 - [Download the Debian package](https://richelbilderbeek.github.io/ProPokeVolley/propokevolley.deb), for Debian 13 and Ubuntu 24.04 or newer:
   see [how to install it](#install-on-debian-and-ubuntu)
