@@ -781,6 +781,17 @@ public class propokevolley_test
     assert_contains("docs/play.md", "<iframe");
   }
 
+  /// Tests R8.3: The 'Devlog' page has the posts of the devlog on itch.io, newest first
+  @Test
+  public void devlog_is_newest_first() throws IOException
+  {
+    final List<String> dates = find_all(read("docs/devlog.md"), "^(\\d{4}-\\d{2}-\\d{2})\\. ");
+    assertFalse(dates.isEmpty());
+    final List<String> sorted = new ArrayList<>(dates);
+    sorted.sort(Collections.reverseOrder());
+    assertEquals(sorted, dates);
+  }
+
   /// Tests R8.4: The visitors of each page are counted with GoatCounter, without using cookies
   @Test
   public void visitors_are_counted() throws IOException

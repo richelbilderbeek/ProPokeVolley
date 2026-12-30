@@ -97,9 +97,9 @@ The requirements of these requirements.
 | ---- | ------------- | -------- | ------- |
 | R8.1 | There is a Zensical website about the game, that is updated by a CI script | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L769) |
 | R8.2 | The 'Play' page has the game, playable in the browser | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L776) |
-| R8.3 | The 'Devlog' page has the posts of the devlog on itch.io, newest first | To do | [1](https://github.com/richelbilderbeek/ProPokeVolley/issues/1) |
-| R8.4 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L784) |
-| R8.5 | The website has a page called 'Screenshots', which shows screenshots of new features in later releases | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L792), [2](screenshots/propokevolley_2_0.png) |
-| R8.6 | The website of the game matches the theme of the game and uses in-game sprites as elements of that theme | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L810), [2](screenshots/website.png) |
+| R8.3 | The 'Devlog' page has the posts of the devlog on itch.io, newest first | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L784) |
+| R8.4 | The visitors of each page are counted with GoatCounter, without using cookies | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L795) |
+| R8.5 | The website has a page called 'Screenshots', which shows screenshots of new features in later releases | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L803), [2](screenshots/propokevolley_2_0.png) |
+| R8.6 | The website of the game matches the theme of the game and uses in-game sprites as elements of that theme | Done | [1](https://github.com/richelbilderbeek/ProPokeVolley/blob/main/tests/propokevolley_test.java#L821), [2](screenshots/website.png) |
 
 <!-- markdownlint-enable MD013 -->
